@@ -58,6 +58,7 @@ FD_EXTENSION_SUBDIR(dict_json       "Load Diameter dictionary definitions from J
 ENDIF (NOT CMAKE_BUILD_TYPE MATCHES "DebianPackage")
 FD_EXTENSION_SUBDIR(dict_legacy_xml "Load Diameter dictionary definitions from XML files."    OFF)
 
+FD_EXTENSION_SUBDIR(dict_cxdx "Diameter Cx/Dx (3GPP TS 29.228 / TS 29.229) Dictionary definitions" ON)
 
 ####
 # Diameter applications
